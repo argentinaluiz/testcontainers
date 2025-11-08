@@ -42,7 +42,7 @@ describe('Primeiro Container de Teste', () => {
     // Desconecta do Redis
     await redisClient.quit();
     // Para o container
-    await container.stop();
+    //await container.stop();
     //Para debugging, usar a variável de ambiente TESTCONTAINERS_RYUK_DISABLED=true
     //await container.stop({ remove: false });
     
@@ -51,7 +51,7 @@ describe('Primeiro Container de Teste', () => {
 
   test('deve ter um container Redis rodando', () => {
     expect(container).toBeDefined();
-    expect(container.getHost()).toBe('127.0.0.1'); //pode ser localhost de como o testcontainers está configurado
+    expect(container.getHost()).toBe('localhost'); //pode ser localhost de como o testcontainers está configurado
     expect(container.getMappedPort(6379)).toBeGreaterThan(0);
   });
 

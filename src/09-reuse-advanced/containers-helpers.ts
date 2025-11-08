@@ -83,3 +83,7 @@ export async function tryStartContainer<T>(fn: () => Promise<T>): Promise<T> {
 }
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+
+
+//test 1 docker start (iniciou o container)
+//test 2 docker start (erro) -> tente de novo -> tento de novo

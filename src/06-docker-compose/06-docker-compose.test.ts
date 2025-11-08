@@ -32,7 +32,7 @@ describe('Docker Compose com Testcontainers', () => {
   });
 
   it('deve ter todos os serviços rodando', () => {
-    const postgres = environment.getContainer('postgres-1');
+    const postgres = environment.getContainer('postgres-1'); 
     const redis = environment.getContainer('redis-1');
     const rabbitmq = environment.getContainer('rabbitmq-1');
 

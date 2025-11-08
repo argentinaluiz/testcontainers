@@ -22,6 +22,7 @@ describe("Gerenciamento de Redes", () => {
       // Cria uma rede customizada para comunicação entre Keycloak e PostgreSQL
       network = await new Network().start();
 
+
       // PostgreSQL - banco de dados do Keycloak (usando módulo PostgreSqlContainer)
       postgresContainer = await new PostgreSqlContainer("postgres:15-alpine")
         .withNetwork(network)

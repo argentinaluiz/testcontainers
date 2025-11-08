@@ -3,7 +3,7 @@ import {
   StartedPostgreSqlContainer,
 } from "@testcontainers/postgresql";
 import { Pool, type PoolClient } from "pg";
-
+//testes paralelo 
 describe("PostgreSQL 1", () => {
   let container: StartedPostgreSqlContainer;
   let pgPool: Pool;

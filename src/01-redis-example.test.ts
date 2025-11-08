@@ -7,6 +7,7 @@ test("deve armazenar e recuperar dados do Redis usando Testcontainers", async ()
   const container = await new GenericContainer("redis:7-alpine")
     .withExposedPorts(6379)
     .start();
+    
   console.log(
     `⏱️  Container iniciado em: ${(performance.now() - setupStart).toFixed(
       2
@@ -37,6 +38,7 @@ test("deve armazenar e recuperar dados do Redis usando Testcontainers", async ()
   );
 
   const cleanupStart = performance.now();
+  //await sleep(60000);
   // Para o container e remove o container
   await container.stop();
   //Para debugging, usar a variável de ambiente TESTCONTAINERS_RYUK_DISABLED=true
@@ -47,3 +49,6 @@ test("deve armazenar e recuperar dados do Redis usando Testcontainers", async ()
     )}ms`
   );
 });
+
+
+const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
